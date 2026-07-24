@@ -37,9 +37,16 @@ console.log(gameName.split('-'));
 // ********************************** FOR MORE MDN WEBSITE & DOCUMENTATION PART ********************************** //
 
 
+function drawTriangle(rows){
+    for (let i = 1; i <= rows; i++){
+        console.log('*'.repeat(i));
+        
+    }
+}
+drawTriangle(22);
 
 
-
+// ********************* ABEOVE ONE IS A RANDOM QUESTION FROM LIVE SESSION ******************************** //
 
 
 
