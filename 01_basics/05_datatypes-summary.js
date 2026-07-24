@@ -32,3 +32,30 @@ const myFunction = function (){
 }
 
 console.log(typeof myFunction);
+
+
+// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+// STACK MEMORY (Primitive),  HEAP MEMORY (Non primitive) //
+
+
+let myGitname = "anirbank33@gmaildotcom"
+let anothername = "anirbank11606326@gmaildotcom"
+console.log(anothername);
+console.log(myGitname);
+
+let userOne = {
+    email : "anirbank33@gmail.com",
+    upi : "456789@sbi",
+}
+
+let userTwo = userOne
+userTwo.email = "anirbank123@gmail.com"
+console.log(userTwo.email);
+console.log(userOne.email);
+
+
+
+
+
