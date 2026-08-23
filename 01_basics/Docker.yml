@@ -1,0 +1,13 @@
+# Small, supported Node.js runtime for this standalone JavaScript program.
+FROM node:20-alpine
+
+# Run as an unprivileged user already provided by the official image.
+WORKDIR /app
+
+# Copy package metadata first to retain Docker layer caching as dependencies grow.
+COPY --chown=node:node package.json ./
+
+# Copy only application source (unwanted files are excluded by .dockerignore).
+COPY --chown=node:node index.js ./
+
+USER node
